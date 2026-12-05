@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Get a quote | ClearDay Cleaning</title><link rel="stylesheet" href="style.css">
+<body><a class="skip" href="#main">Skip to content</a><header><a href="index.html" class="brand">ClearDay<span>Cleaning</span></a><nav aria-label="Main navigation"><a href="index.html" >Home</a><a href="services.html" >Services</a><a href="quote.html" aria-current=page>Get a quote</a></nav></header>
+<main id="main">
+<section class="interior quote"><div><p class="eyebrow">Quote request</p><h1>Tell us what needs cleaning.</h1><p class="intro">Choose a service and share a few details about your space.</p><p class="notice">This is a portfolio demo. Use sample details. Entries stay on this page and are never sent or saved.</p></div>
+<form id="quote-form" novalidate>
+<p class="form-note">All fields are required except notes.</p>
+<div class="fields">
+<div><label for="name">Full name</label><input id="name" name="name" autocomplete="name" required maxlength="100" aria-describedby="name-error"><p class="error" id="name-error" hidden></p></div>
+<div><label for="email">Email address</label><input id="email" name="email" type="email" autocomplete="email" required maxlength="254" aria-describedby="email-error"><p class="error" id="email-error" hidden></p></div>
+<div><label for="service">Cleaning service</label><select id="service" name="service" required aria-describedby="service-error"><option value="">Choose a service</option><option value="recurring">Recurring cleaning</option><option value="deep">Deep cleaning</option><option value="move">Move-in / move-out</option></select><p class="error" id="service-error" hidden></p></div>
+<div><label for="size">Home size</label><select id="size" name="size" required aria-describedby="size-error"><option value="">Choose a home size</option><option>Studio or 1 bedroom</option><option>2 bedrooms</option><option>3 bedrooms</option><option>4+ bedrooms</option></select><p class="error" id="size-error" hidden></p></div>
+<div class="wide"><label for="notes">Notes <span>(optional)</span></label><textarea id="notes" name="notes" rows="3" maxlength="500"></textarea></div>
+</div><button class="primary" type="submit">Submit demo request</button>
+</form><section id="confirmation" class="confirmation" hidden aria-labelledby="confirmation-title"><h2 id="confirmation-title" tabindex="-1">Demo request complete</h2><p id="summary"></p><p>No information was sent.</p><button type="button" class="secondary" id="restart">Start another request</button></section>
+</section><script src="quote.js" defer></script></main><footer><strong>ClearDay Cleaning</strong><span>Fictional business · Portfolio demo</span></footer></body></html>
