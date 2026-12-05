@@ -1,7 +1,7 @@
 # ClearDay Cleaning | Website QA report
 
 **Build tested:** Local portfolio demo · **Date:** December 5, 2026  
-**Environment:** ChatGPT in-app browser with 375 px and 1280 px viewport widths
+**Environment:** Browser testing at viewport widths of 375 px and 1280 px
 
 | Test | Steps | Expected and observed result | Status |
 |---|---|---|---|
